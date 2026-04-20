@@ -1,0 +1,26 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "lalohao@gmail.com",
+                "Name": "Hao"
+            }
+        ],
+        "Category": "Windows and Tasks",
+        "Description": "Compact virtual desktop pager with configurable cell sizes and display modes",
+        "EnabledByDefault": true,
+        "Icon": "user-desktop",
+        "Id": "systems.hao.compactpager",
+        "License": "GPL-2.0+",
+        "Name": "Compact Pager",
+        "ServiceTypes": [
+            "Plasma/Applet"
+        ],
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.virtualdesktops"
+    ]
+}

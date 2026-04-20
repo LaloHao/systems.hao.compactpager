@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="cellWidth" type="Int">
+            <default>24</default>
+        </entry>
+        <entry name="cellHeight" type="Int">
+            <default>18</default>
+        </entry>
+        <entry name="cellSpacing" type="Int">
+            <default>3</default>
+        </entry>
+        <entry name="displayMode" type="Int">
+            <default>0</default>
+        </entry>
+        <entry name="showNumbers" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="activeColor" type="String">
+            <default>#00ff00</default>
+        </entry>
+        <entry name="inactiveColor" type="String">
+            <default>#333333</default>
+        </entry>
+    </group>
+</kcfg>
